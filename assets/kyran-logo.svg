@@ -1,0 +1,29 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 320 320"
+  fill="none"
+  role="img"
+  aria-labelledby="kyranLogoTitle"
+>
+  <title id="kyranLogoTitle">Kyran Digital logo</title>
+  <path
+    d="M56 42V250L56 250L86 220V42H56Z"
+    fill="#157579"
+  />
+  <path
+    d="M114 42V152L212 250H256L144 138V42H114Z"
+    fill="#C4A482"
+  />
+  <path
+    d="M176 96L264 42H214L142 86V126L176 96Z"
+    fill="#157579"
+  />
+  <path
+    d="M144 142L218 116L264 154L212 154L168 176L144 142Z"
+    fill="#157579"
+  />
+  <path
+    d="M142 130L214 250H258L178 116L142 130Z"
+    fill="#157579"
+  />
+</svg>
